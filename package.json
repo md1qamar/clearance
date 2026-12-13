@@ -1,0 +1,48 @@
+{
+  "name": "clearance",
+  "version": "0.1.0",
+  "description": "Zero-LLM principal-aware capability firewall, cryptographic human-approval escrow, guard false-positive calibrator, and tool-authorization auditor for AI agents.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "clearance": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "mcp",
+    "authorization",
+    "capability-security",
+    "human-in-the-loop",
+    "ed25519",
+    "guardrails",
+    "static-analysis",
+    "sarif",
+    "cli",
+    "typescript"
+  ],
+  "author": "md1qamar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2"
+  }
+}
